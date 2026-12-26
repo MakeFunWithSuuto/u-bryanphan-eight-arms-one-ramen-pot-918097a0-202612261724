@@ -1,0 +1,31 @@
+{
+  "title": "Eight Arms, One Ramen Pot — Master Tako's Midnight Counter",
+  "competition": "u-bryanphan-eight-arms-one-ramen-pot-918097a0",
+  "entrypoint": "main.py",
+  "output": "/output/entry.png",
+  "format": "JPEG",
+  "dimensions": {
+    "width": 1024,
+    "height": 1024
+  },
+  "max_bytes": 1048576,
+  "asset": "assets/entry_image.jpg",
+  "concept": {
+    "subject": "Focused vermilion-orange octopus ramen chef wearing a knotted white hachimaki headband and indigo happi apron behind one simmering central ramen stock pot.",
+    "storytelling": "Dynamic three-quarter counter composition capturing simultaneous kitchen tasks: shaking golden curly noodles in a bamboo tebo strainer, pouring luminous golden broth with a ladle, plating seared chashu with long chopsticks, sprinkling fresh green scallions, sliding a steaming finished ramen bowl across the hinoki counter, ringing the brass service bell with a curled tentacle tip, and casually dabbing sweat from its brow with a folded kitchen towel.",
+    "lighting": "Warm amber tungsten and red-orange paper lantern glow illuminating backlit rising steam and glowing golden tonkotsu broth against a cozy dark wooden shop interior with wave-patterned noren curtains.",
+    "clarity": "Clean 1024x1024 square composition with strong focal hierarchy and zero text or lettering artifacts."
+  },
+  "modules": [
+    {
+      "path": "main.py",
+      "functions": [
+        "inspect_png",
+        "inspect_jpeg",
+        "validate_image_bytes",
+        "resolve_asset_path",
+        "emit_entry"
+      ]
+    }
+  ]
+}
