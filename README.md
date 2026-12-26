@@ -1,10 +1,10 @@
 # Eight Arms, One Ramen Pot
 
-[![Competition](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
-[![Rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/MakeFunWithSuuto/u-bryanphan-eight-arms-one-ramen-pot-918097a0-202612261724/rank.svg)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
-[![Reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/MakeFunWithSuuto/u-bryanphan-eight-arms-one-ramen-pot-918097a0-202612261724/reward.svg)](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![Competition](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![Rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/MakeFunWithSuuto/u-bryanphan-eight-arms-one-ramen-pot-918097a0-202612261724/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![Reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/MakeFunWithSuuto/u-bryanphan-eight-arms-one-ramen-pot-918097a0-202612261724/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
-Entry for the [Eight Arms, One Ramen Pot](https://make.fun/competitions/u-bryanphan-eight-arms-one-ramen-pot-918097a0) competition on [make.fun](https://make.fun).
+Entry for the [Eight Arms, One Ramen Pot](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0) competition on [make.fun](https://make.fun).
 
 ## Concept
 
